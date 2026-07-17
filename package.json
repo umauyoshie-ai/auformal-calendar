@@ -1,0 +1,8 @@
+{
+  "name": "auformal-calendar",
+  "version": "1.0.0",
+  "description": "AU-formal 地域の部活動カレンダー",
+  "dependencies": {
+    "node-ical": "^0.26.1"
+  }
+}
